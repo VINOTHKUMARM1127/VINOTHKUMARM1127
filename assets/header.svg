@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 320" width="1080" height="320" font-family="Arial, sans-serif">
+<title>Vinoth Kumar M · Full Stack Developer · India</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".35"><stop stop-color="#21104f"/><stop offset=".46" stop-color="#4927ab"/><stop offset=".78" stop-color="#1956ce"/><stop offset="1" stop-color="#039ab7"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#d4a5ff"/><stop offset="1" stop-color="#5cfff0"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="white" opacity=".1"/></pattern>
+<clipPath id="box"><rect width="1080" height="320" rx="24"/></clipPath>
+<clipPath id="type"><rect x="56" y="190" width="500" height="60"/></clipPath>
+<style>@media(prefers-reduced-motion:no-preference){#type rect{animation:write 1.4s steps(26) backwards}@keyframes write{from{width:0px}to{width:500px}}}</style>
+</defs>
+<g clip-path="url(#box)">
+<rect width="1080" height="320" fill="url(#sky)"/><path fill="url(#grid)" d="M0 0H1080V320H0z"/>
+<g transform="translate(850 161) rotate(-24)" fill="none" stroke="#a1faff">
+<circle r="191" opacity=".22"/><circle r="133" opacity=".42" stroke-dasharray="3 8"/>
+<ellipse rx="267" ry="88" opacity=".6"/><circle cx="-267" r="7" fill="#7effeb"/><circle cy="-133" r="5" fill="white"/>
+<rect x="-92" y="-92" width="184" height="184" rx="43" transform="rotate(10)" fill="#281478" fill-opacity=".4"/>
+<rect x="-92" y="-92" width="184" height="184" rx="43" transform="rotate(23)" fill="#221559" stroke="url(#edge)" stroke-width="4"/>
+<path transform="rotate(24)" d="M-40 -27L-68 0L-40 27M40 -27L68 0L40 27M12 -43L-12 43" stroke="url(#edge)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="white" font-weight="bold">
+<text x="58" y="77" fill="#91ffef" font-size="22" letter-spacing="4">HELLO FROM INDIA</text>
+<text x="53" y="164" font-size="76" letter-spacing="-3">Vinoth Kumar M</text>
+<text x="56" y="231" font-size="38" clip-path="url(#type)">Full Stack Developer</text>
+</g><rect x="58" y="266" width="158" height="5" rx="2" fill="url(#edge)"/>
+</g></svg>
